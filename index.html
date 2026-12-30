@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Typing Speed Test</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="./assets/images/logo-large.svg" alt="">
+    </div>
+    <div class="header-right">
+      <img src="./assets/images/icon-personal-best.svg" alt="">
+      <p>Personal best: <span>92 WPM</span></p>
+    </div>
+  </header>
+  <main>
+    <div class="menu">
+      <div class="Head-result">
+        <p>WPM: <span> 0 </span></p>
+        <hr class="line">
+
+        <p>Accuracy: <span id="accuracy"> 100% </span></p>
+        <hr class="line">
+
+        <p>Timer: <span class="timer"> 0:60 </span></p>
+      </div>
+      <div class="user-buttons">
+        <div class="difficulty-level">
+          <span class="label"> Difficulty:</span>
+          <button class="difficulty-btn" >Easy</button>
+          <button class="difficulty-btn">Medium</button>
+          <button class="difficulty-btn">Hard</button>
+        </div>
+        <hr class="line">
+
+        <div class="timerSec">
+          <span class="label">Mode: </span>
+          <button class="timerSec-btn">Timed(60s)</button>
+          <button class="timerSec-btn">Passage</button>
+        </div>
+      </div>
+    </div>
+    <div class="challenge">
+      <p class="chalangeParag "></p>
+      <textarea  id="typing-input"></textarea>
+      <div class="StartField">
+        <button class="Start-Btn"> Start Typing Test</button>
+        <p> Or click the textand start typing</p>
+      </div>
+    </div>
+
+  </main>
+
+
+
+
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+  <script src="script.js"></script>
+</body>
+
+</html>
